@@ -1,0 +1,30 @@
+{
+  "cycles": [
+    {
+      "wake_ce": 10.552600860595703,
+      "transfer_loss": 10.57641887664795,
+      "transfer_ce": 10.552600860595703,
+      "transfer_js": 0.23817721009254456,
+      "seconds": 1.0576292087789625,
+      "peak_gib": 2.4062204118818045
+    },
+    {
+      "wake_ce": 7.899316310882568,
+      "transfer_loss": 7.919745922088623,
+      "transfer_ce": 7.899316310882568,
+      "transfer_js": 0.2042946070432663,
+      "seconds": 0.7800425000023097,
+      "peak_gib": 2.407639341428876
+    }
+  ],
+  "resumed_cycle": {
+    "wake_ce": 7.899316310882568,
+    "transfer_loss": 7.919745922088623,
+    "transfer_ce": 7.899316310882568,
+    "transfer_js": 0.2042946070432663,
+    "seconds": 0.7896596249192953,
+    "peak_gib": 2.4077765475958586
+  },
+  "persistent_reload_verified": true,
+  "resume_tensor_hash_match": true
+}

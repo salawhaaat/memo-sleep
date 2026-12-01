@@ -1,0 +1,35 @@
+[project]
+name = "memo-sleep"
+version = "0.1.0"
+description = "Does a trainable memory model beat retrieval for fast-changing documentation? A MeMo-style memory with SLEEP-style consolidation, tested on LangGraph docs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mlx-lm>=0.28",
+  "numpy",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/memo_sleep"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# E501: frozen question text; B023/B905: loop closures run immediately, zip lengths are checked upstream
+ignore = ["E501", "B023", "B905"]

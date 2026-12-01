@@ -1,0 +1,35 @@
+{
+  "payload": {
+    "boundaries": [
+      {
+        "boundary": 1,
+        "current_deployment": "# Deployment\nThe button is BETA_LAUNCH.",
+        "embeddings_computed": 1,
+        "rankings_equal": 3,
+        "renames": []
+      },
+      {
+        "boundary": 2,
+        "current_deployment": "# Deployment\nThe button is GAMMA_START.",
+        "embeddings_computed": 1,
+        "rankings_equal": 3,
+        "renames": [
+          [
+            "worker.md",
+            "jobs.md"
+          ]
+        ]
+      },
+      {
+        "boundary": 3,
+        "current_deployment": null,
+        "embeddings_computed": 0,
+        "rankings_equal": 3,
+        "renames": []
+      }
+    ],
+    "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "scope": "synthetic revectoring correctness smoke"
+  },
+  "sha256": "cd49d2523dee08500e8ff1587270427b31729383ae3f913d8b20af5ae909a62d"
+}

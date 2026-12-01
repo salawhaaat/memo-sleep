@@ -1,0 +1,50 @@
+{
+  "payload": {
+    "cases": [
+      {
+        "committed_at": "2026-07-27T18:49:43+02:00",
+        "full_rebuild_equal": true,
+        "line": 30,
+        "path": "src/oss/langgraph/agentic-rag.mdx",
+        "previous_reference": null,
+        "question": "Where does the first “retrieval” link in the Overview of LangGraph’s agentic RAG tutorial point?",
+        "reference": "/oss/langchain/retrieval",
+        "rerendered_chunks": null,
+        "revision": "2db3251bb9cb938e8d7b86e9594e05d1ef813639",
+        "sha256": "fddbc5e5c814b32d445394404b596df6232f779647ff9e90d4f2cf594ca1a1fd",
+        "source": "In this tutorial we will build a [retrieval](/oss/langchain/retrieval) agent using LangGraph.",
+        "supporting_chunk_in_top_four": true
+      },
+      {
+        "committed_at": "2026-07-27T18:51:24+02:00",
+        "full_rebuild_equal": true,
+        "line": 30,
+        "path": "src/oss/langgraph/agentic-rag.mdx",
+        "previous_reference": "/oss/langchain/retrieval",
+        "question": "Where does the first “retrieval” link in the Overview of LangGraph’s agentic RAG tutorial point?",
+        "reference": "/oss/deepagents/retrieval",
+        "rerendered_chunks": 2,
+        "revision": "aa0ddeb6e6325795eb20b733575c1ccf266a8cca",
+        "sha256": "1a7bf32ed3bb1094bf6390ee613fcc5655157d1b849ff33f5f01d86aaaccc53f",
+        "source": "In this tutorial we will build a [retrieval](/oss/deepagents/retrieval) agent using LangGraph.",
+        "supporting_chunk_in_top_four": true
+      },
+      {
+        "committed_at": "2026-07-27T18:54:43+02:00",
+        "full_rebuild_equal": true,
+        "line": 30,
+        "path": "src/oss/langgraph/agentic-rag.mdx",
+        "previous_reference": "/oss/deepagents/retrieval",
+        "question": "Where does the first “retrieval” link in the Overview of LangGraph’s agentic RAG tutorial point?",
+        "reference": "/oss/langchain/retrieval",
+        "rerendered_chunks": 2,
+        "revision": "f89e3ef5e3a1a042d4c2728a5a98a53a9b586893",
+        "sha256": "fddbc5e5c814b32d445394404b596df6232f779647ff9e90d4f2cf594ca1a1fd",
+        "source": "In this tutorial we will build a [retrieval](/oss/langchain/retrieval) agent using LangGraph.",
+        "supporting_chunk_in_top_four": true
+      }
+    ],
+    "scope": "single real page, development and engineering check only"
+  },
+  "sha256": "53778c48e81a8316b9eead745e92b453322c8c1efb89bc9e693cd62192f73467"
+}

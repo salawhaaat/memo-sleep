@@ -1,0 +1,88 @@
+{
+  "payload": {
+    "agreement": 19,
+    "cases": {
+      "1": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "10": {
+        "first": "correct",
+        "independent": "correct"
+      },
+      "11": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "12": {
+        "first": "correct",
+        "independent": "correct"
+      },
+      "13": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "14": {
+        "first": "correct",
+        "independent": "correct"
+      },
+      "15": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "16": {
+        "first": "stale",
+        "independent": "stale"
+      },
+      "17": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "18": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "19": {
+        "first": "stale",
+        "independent": "stale"
+      },
+      "2": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "20": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "3": {
+        "first": "stale",
+        "independent": "wrong"
+      },
+      "4": {
+        "first": "correct",
+        "independent": "correct"
+      },
+      "5": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "6": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "7": {
+        "first": "wrong",
+        "independent": "wrong"
+      },
+      "8": {
+        "first": "correct",
+        "independent": "correct"
+      },
+      "9": {
+        "first": "wrong",
+        "independent": "wrong"
+      }
+    }
+  },
+  "sha256": "e67b62f59a6895af4278d1009fb6ffb5c6605aca23c6fe945d36f3fac26f44f4"
+}

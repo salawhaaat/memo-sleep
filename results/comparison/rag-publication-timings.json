@@ -1,0 +1,74 @@
+{
+  "payload": {
+    "encoder_sha256": "f510a16c1074decc21b320b1401e0f29173e8fbe748ff088295ebcf9225637ec",
+    "excluded": [
+      "initial encoder and predecessor load",
+      "verification/readback after timed sequence",
+      "lexical index serialization",
+      "durable fsync",
+      "remote transfer or serving readiness"
+    ],
+    "grouped_snapshot_timing_sha256": "9586a2f0f3343500f29c0e43032e769bb6f218de3af7c7cba27efb237e29f4c5",
+    "included": [
+      "incremental snapshot build and new encodings",
+      "full rebuild of snapshot BM25",
+      "parse eligible signed histories and rebuild their BM25",
+      "write snapshot chunks/vectors/metadata to a local temporary directory"
+    ],
+    "scope": "Warm CPU publication proxy in a new process on the Mac. The previous verified vector index and MiniLM are loaded first.",
+    "updates": [
+      {
+        "active_snapshot_matches_verified_full_index": true,
+        "from_night": 0,
+        "incremental_snapshot_seconds": 0.859221582999453,
+        "new_embeddings": 62,
+        "night": 1,
+        "no_future_source": true,
+        "sequential_total_seconds": 0.9226114579942077,
+        "serialized_snapshot_bytes": 5250528,
+        "serialized_snapshot_roundtrip_exact": true,
+        "signed_history_lexical_rebuild_seconds": 0.0007883331272751093,
+        "signed_hunk_parse_seconds": 0.0012182500213384628,
+        "signed_hunks": 21,
+        "snapshot_chunks": 1893,
+        "snapshot_lexical_rebuild_seconds": 0.04516358394175768,
+        "snapshot_write_seconds": 0.01621970790438354
+      },
+      {
+        "active_snapshot_matches_verified_full_index": true,
+        "from_night": 1,
+        "incremental_snapshot_seconds": 4.223219000035897,
+        "new_embeddings": 373,
+        "night": 4,
+        "no_future_source": true,
+        "sequential_total_seconds": 4.291603875113651,
+        "serialized_snapshot_bytes": 5320745,
+        "serialized_snapshot_roundtrip_exact": true,
+        "signed_history_lexical_rebuild_seconds": 0.0038499999791383743,
+        "signed_hunk_parse_seconds": 0.004852834157645702,
+        "signed_hunks": 155,
+        "snapshot_chunks": 1919,
+        "snapshot_lexical_rebuild_seconds": 0.04379954095929861,
+        "snapshot_write_seconds": 0.01588249998167157
+      },
+      {
+        "active_snapshot_matches_verified_full_index": true,
+        "from_night": 4,
+        "incremental_snapshot_seconds": 6.603651624871418,
+        "new_embeddings": 665,
+        "night": 7,
+        "no_future_source": true,
+        "sequential_total_seconds": 6.717600584030151,
+        "serialized_snapshot_bytes": 4446206,
+        "serialized_snapshot_roundtrip_exact": true,
+        "signed_history_lexical_rebuild_seconds": 0.026948792161419988,
+        "signed_hunk_parse_seconds": 0.03712845779955387,
+        "signed_hunks": 388,
+        "snapshot_chunks": 1619,
+        "snapshot_lexical_rebuild_seconds": 0.035795667208731174,
+        "snapshot_write_seconds": 0.014076041989028454
+      }
+    ]
+  },
+  "sha256": "518c647da8a1de2ebd82f9b049021127dc968f32c5fea2fda0965c7373a416f0"
+}

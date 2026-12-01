@@ -1,0 +1,37 @@
+{
+  "payload": {
+    "encoder_sha256": "f510a16c1074decc21b320b1401e0f29173e8fbe748ff088295ebcf9225637ec",
+    "reranker": "IDF-weighted lexical match coverage, no cached cross-encoder",
+    "scope": "MiniLM snapshot index build and embed wall time, excluding write, lexical and history build",
+    "windows": [
+      {
+        "chunks_embedded_incremental": 62,
+        "chunks_embedded_rebuild": 1892,
+        "exact_match_with_full_rebuild": true,
+        "from_night": 0,
+        "full_rebuild_seconds": 18.56310383300297,
+        "incremental_seconds": 0.8425220830831677,
+        "night": 1
+      },
+      {
+        "chunks_embedded_incremental": 373,
+        "chunks_embedded_rebuild": 1918,
+        "exact_match_with_full_rebuild": true,
+        "from_night": 1,
+        "full_rebuild_seconds": 20.352894791867584,
+        "incremental_seconds": 4.174676374997944,
+        "night": 4
+      },
+      {
+        "chunks_embedded_incremental": 665,
+        "chunks_embedded_rebuild": 1619,
+        "exact_match_with_full_rebuild": true,
+        "from_night": 4,
+        "full_rebuild_seconds": 15.018838833784685,
+        "incremental_seconds": 6.469592459034175,
+        "night": 7
+      }
+    ]
+  },
+  "sha256": "9586a2f0f3343500f29c0e43032e769bb6f218de3af7c7cba27efb237e29f4c5"
+}

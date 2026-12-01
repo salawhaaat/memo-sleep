@@ -1,0 +1,13 @@
+{
+  "payload": {
+    "checkpoints_reverified": 10,
+    "future_sources": 0,
+    "max_packed_tokens": 768,
+    "queries_with_both_source_types": {
+      "1": 16,
+      "4": 16,
+      "7": 18
+    }
+  },
+  "sha256": "d0502347a9732ee9066e62b50a484451473117d3d8786c677c6f8b168d65d843"
+}

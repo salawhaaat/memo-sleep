@@ -1,0 +1,73 @@
+{
+  "payload": {
+    "base": {
+      "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b"
+    },
+    "checkpoints": {
+      "continual-1": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "971e11cc95b246d5d28b8a00882aee4f30bb59508800c5ac0a2d80afde03e1b8",
+        "tensor": "d7a65f1d0c351e7c69129829b051cb4518d75e608c744bcf8b7e8d4989e51b48"
+      },
+      "continual-4": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "1b3b8b1fb1cc7acd1e60dd343ff1bcbad4f5ed80ab019100f3b7626ed4f80d59",
+        "tensor": "001163e82b29919e18261ef9e7540ab51ef8708655069736a14f80b807167210"
+      },
+      "continual-7": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "2c9329f31dd18fce33f60710d905ac45dd0bef986fbb44ae16f2ade66ee58eed",
+        "tensor": "20c8d4880d495fe8cc4ce0d245d30cf86e27fb21f4d0ecc040dab5e6a13ae82d"
+      },
+      "fresh-1": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "038a46de98c2f29b3619fdcb902d2884eeb28fa0084fa6a616ac8d92d7dc4039",
+        "tensor": "f0b8e212a029d14db0e3893ea51719e230ab10cf5e75baeb9c30807d276c4950"
+      },
+      "fresh-4": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "50b6b10c12298c05b15316280411a9d12fe656e7f4529afbe89dc9e9204a3741",
+        "tensor": "39e35087fb8b9577a4fa3a4f3b9bd4b634e34bfd1603749085a90102e0295991"
+      },
+      "fresh-7": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "621c35d83a8b6247c9401ba95a00c609fc3072a30f53f0cb513c7f8d439da2ff",
+        "tensor": "9b9f2b80d5ca395423caa6bec58f52f4637f773faf851346314e3b03f2f00802"
+      },
+      "sleep-1": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "8813adfc4b1d3d511103e73c6e7834736d21338146133d1e89015fa89ee418db",
+        "tensor": "b21b05787a39e59fae2caa6ea5cb4be62c418ff3ef362d64527b5cc5594b56e3"
+      },
+      "sleep-4": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "b3d6cca0e7f9e3ce9371af42b1efad03f3d82bbcb03889b633bb82a27f01db57",
+        "tensor": "36ef8d94e2ae63f4bb8183bf49880a21acf2012e03b032f885b6e17c1234cb76"
+      },
+      "sleep-7": {
+        "config": "4b77be6a833bd1234f15f3c0794441b1f94a28a9ddf8b3200158c3673844fbd7",
+        "marker": "0bcab0a2dd966432ec34f020b19729a129936c16c887887b083490c0d2fc3bf9",
+        "tensor": "757683eeab523f626d860c298a32f8ac342f91fe5b9f04d5dfab06a3e6675307"
+      }
+    },
+    "code_sha256": "b132fb9bc4e6792e2682df4111350d2e68f66aa2bc6eb43dcb44acdf2ff8503b",
+    "data_sha256": "dd03a78e9f468073247118b94d75aaa4ece683760fe2f44baaaacb2ce352e1dd",
+    "settings": {
+      "answer_tokens": 96,
+      "arms": [
+        "fresh",
+        "sleep",
+        "continual",
+        "rag",
+        "executive_only"
+      ],
+      "evidence_tokens": 768,
+      "final": "Answer the LangGraph question concisely and preserve exact technical names. Tool evidence may be wrong or incomplete. Prefer the current revision when asked for a current value. In Git diffs plus marks additions and minus marks removals. If support is available, cite it using [source: relative/path, YYYY-MM-DD]. If you cannot answer, say you do not know.",
+      "memory": "You answer questions about versioned LangGraph documentation. Give the exact documented fact concisely. Respect the requested version. If the cutoff is later and the question asks about an earlier version, give the earlier documented value.",
+      "memory_tokens": 56,
+      "plan": "Write two short questions that would help answer the request. Keep literal API names. Put one question on each line. Do not propose an answer or an identifier not in the request."
+    }
+  },
+  "sha256": "91837b51ab225ab78e40f2e9a6b33a95bf9fa834ca6c2775ab7bbe5d3da08adc"
+}

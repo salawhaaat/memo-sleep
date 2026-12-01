@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/raw/
+models/
+adapters/
+*.safetensors
+third_party/
+data/cache/
+data/nights/*/snapshot/
+
+# Local research workspace and publication staging
+/.pytest_cache/
+/publication/
+/logs/
+/data/
+.env
+.env.*
+

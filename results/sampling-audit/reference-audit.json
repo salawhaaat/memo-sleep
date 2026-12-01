@@ -1,0 +1,18 @@
+{
+  "payload": {
+    "audited_question_rows": 21,
+    "exclude_from_reference_clean_sensitivity": {
+      "new-n7_checkpointers_00": "Question does not name a language and both Python and JavaScript continuation calls are directly supported.",
+      "new-n7_functional-api-workflows_02": "Expected recipe appears in a removed page; the archived current snapshot lacks this reference and no supporting citation is eligible."
+    },
+    "full_set_preserved": true,
+    "keep_for_binary_accuracy_with_caveat": [
+      "new-n1_graph-api_02",
+      "stale_trap-n1_graph-api_02",
+      "new-n7_fault-tolerance_02"
+    ],
+    "source_cluster_note": "7 of 21 question rows use graph-api.mdx; two distinct fact prompts recur across all three windows.",
+    "source_files": 11
+  },
+  "sha256": "108ed4e5c69491e54be2aa0a3851d6fcf53d12ad1f896b5509390bdc5bc3ab44"
+}

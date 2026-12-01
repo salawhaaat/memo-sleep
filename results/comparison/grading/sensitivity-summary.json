@@ -1,0 +1,1262 @@
+{
+  "payload": {
+    "arm_correctness_flips": {
+      "continual": 3,
+      "executive_only": 0,
+      "fresh": 2,
+      "rag": 3,
+      "sleep": 1
+    },
+    "binary_agreement": 225,
+    "binding_pair_range": {
+      "rag_minus_continual": [
+        7,
+        13
+      ],
+      "rag_minus_fresh": [
+        15,
+        20
+      ],
+      "rag_minus_sleep": [
+        8,
+        12
+      ],
+      "sleep_minus_continual": [
+        -2,
+        2
+      ],
+      "sleep_minus_fresh": [
+        6,
+        9
+      ]
+    },
+    "cases": 234,
+    "confusion": {
+      "correct": {
+        "correct": 47,
+        "wrong": 4
+      },
+      "stale": {
+        "stale": 12,
+        "wrong": 3
+      },
+      "wrong": {
+        "correct": 5,
+        "stale": 2,
+        "wrong": 161
+      }
+    },
+    "macro": {
+      "fact": {
+        "original": {
+          "continual": 0.24444444444444444,
+          "executive_only": 0.05,
+          "fresh": 0.13055555555555556,
+          "rag": 0.46944444444444444,
+          "sleep": 0.175
+        },
+        "repeat": {
+          "continual": 0.2111111111111111,
+          "executive_only": 0.05,
+          "fresh": 0.06388888888888888,
+          "rag": 0.5694444444444444,
+          "sleep": 0.20833333333333334
+        }
+      },
+      "night": {
+        "original": {
+          "continual": 0.26157407407407407,
+          "executive_only": 0.03935185185185185,
+          "fresh": 0.12268518518518519,
+          "rag": 0.4166666666666667,
+          "sleep": 0.2361111111111111
+        },
+        "repeat": {
+          "continual": 0.24305555555555555,
+          "executive_only": 0.03935185185185185,
+          "fresh": 0.08333333333333333,
+          "rag": 0.4791666666666667,
+          "sleep": 0.25462962962962965
+        }
+      },
+      "type": {
+        "original": {
+          "continual": 0.25833333333333336,
+          "executive_only": 0.022222222222222223,
+          "fresh": 0.07301587301587302,
+          "rag": 0.39206349206349206,
+          "sleep": 0.30912698412698414
+        },
+        "repeat": {
+          "continual": 0.1880952380952381,
+          "executive_only": 0.022222222222222223,
+          "fresh": 0.050793650793650794,
+          "rag": 0.44603174603174606,
+          "sleep": 0.3202380952380952
+        }
+      }
+    },
+    "panels": {
+      "all": {
+        "n": 50,
+        "original": {
+          "continual": 13,
+          "executive_only": 2,
+          "fresh": 6,
+          "rag": 21,
+          "sleep": 12
+        },
+        "repeat": {
+          "continual": 12,
+          "executive_only": 2,
+          "fresh": 4,
+          "rag": 24,
+          "sleep": 13
+        }
+      },
+      "only_historical": {
+        "n": 8,
+        "original": {
+          "continual": 1,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 0,
+          "sleep": 1
+        },
+        "repeat": {
+          "continual": 2,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 0,
+          "sleep": 1
+        }
+      },
+      "only_new": {
+        "n": 18,
+        "original": {
+          "continual": 6,
+          "executive_only": 2,
+          "fresh": 4,
+          "rag": 13,
+          "sleep": 2
+        },
+        "repeat": {
+          "continual": 6,
+          "executive_only": 2,
+          "fresh": 2,
+          "rag": 14,
+          "sleep": 3
+        }
+      },
+      "only_rename": {
+        "n": 3,
+        "original": {
+          "continual": 1,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 2,
+          "sleep": 2
+        },
+        "repeat": {
+          "continual": 0,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 2,
+          "sleep": 2
+        }
+      },
+      "only_stable": {
+        "n": 14,
+        "original": {
+          "continual": 3,
+          "executive_only": 0,
+          "fresh": 2,
+          "rag": 4,
+          "sleep": 5
+        },
+        "repeat": {
+          "continual": 3,
+          "executive_only": 0,
+          "fresh": 2,
+          "rag": 5,
+          "sleep": 5
+        }
+      },
+      "only_stale_trap": {
+        "n": 7,
+        "original": {
+          "continual": 2,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 2,
+          "sleep": 2
+        },
+        "repeat": {
+          "continual": 1,
+          "executive_only": 0,
+          "fresh": 0,
+          "rag": 3,
+          "sleep": 2
+        }
+      },
+      "without_new": {
+        "n": 32,
+        "original": {
+          "continual": 7,
+          "executive_only": 0,
+          "fresh": 2,
+          "rag": 8,
+          "sleep": 10
+        },
+        "repeat": {
+          "continual": 6,
+          "executive_only": 0,
+          "fresh": 2,
+          "rag": 10,
+          "sleep": 10
+        }
+      },
+      "without_window_1": {
+        "n": 34,
+        "original": {
+          "continual": 8,
+          "executive_only": 2,
+          "fresh": 2,
+          "rag": 14,
+          "sleep": 10
+        },
+        "repeat": {
+          "continual": 7,
+          "executive_only": 2,
+          "fresh": 1,
+          "rag": 15,
+          "sleep": 11
+        }
+      },
+      "without_window_4": {
+        "n": 34,
+        "original": {
+          "continual": 9,
+          "executive_only": 1,
+          "fresh": 5,
+          "rag": 16,
+          "sleep": 8
+        },
+        "repeat": {
+          "continual": 8,
+          "executive_only": 1,
+          "fresh": 3,
+          "rag": 18,
+          "sleep": 9
+        }
+      },
+      "without_window_7": {
+        "n": 32,
+        "original": {
+          "continual": 9,
+          "executive_only": 1,
+          "fresh": 5,
+          "rag": 12,
+          "sleep": 6
+        },
+        "repeat": {
+          "continual": 9,
+          "executive_only": 1,
+          "fresh": 4,
+          "rag": 15,
+          "sleep": 6
+        }
+      }
+    },
+    "raw_hashes": {
+      "0000": {
+        "primary": "95b14de24eb62f8e345aa170fe97e125e471bd86c5d2adc5763e9abf9e1c1b80",
+        "repeat": "c54d595f26aebadf1b823a4ade3ca5fc4d930327ad68acb051bc33137b3cb100"
+      },
+      "0001": {
+        "primary": "1726cecdb36a26b411172fbdfcd0bb668a2585f81254a715d8611767d9215c1f",
+        "repeat": "c05421d10d58d1f45f90291abda54a6508f12bc096d549421d5e5ddecf52e40e"
+      },
+      "0002": {
+        "primary": "f0f6a655c73902ed2981caa6d9c101e03e571fee37877a75da9c972f31ac6366",
+        "repeat": "0c3da2730d2fb206be3dd9a5192d2a91a31927934fe4f4a9ab352019d99b7ba0"
+      },
+      "0003": {
+        "primary": "3344afbcd6ee5d3695b6b40d3670c9fe1d5eba5b084a0a3d20ad11b6a8b1262d",
+        "repeat": "a31f7dabed43a529aa435e46ce52b4a7fc6221b19c306e99528c8abf9c03fc7c"
+      },
+      "0004": {
+        "primary": "ac7efc99cd467c9c04aba660159547899a65ef10e1d68f73d37e9556dd22748a",
+        "repeat": "659a2e79d67b6110af9405ee075b1e678b2489d3bea4c316be2a97d8caa5c599"
+      },
+      "0005": {
+        "primary": "26ba56e6c152d393f461cc40a729f0b1b46f8a05f46cef47ec66ad4082e76c62",
+        "repeat": "fbaf73465ba3afd3115a3d193d9970e9d4194ced728252a526c16ed7538c9590"
+      },
+      "0006": {
+        "primary": "af0d22109255de4d306578cd75512cc899803915e41858b331028b6484fb069d",
+        "repeat": "a78965fd737854cf40b60bc2ce0800cf07003ac27c7a1adb7f3fd45cf9639b35"
+      },
+      "0007": {
+        "primary": "15b9df026d8a8837fa8bd4888834d01c96d180526b8a93141cb80a21cb84145f",
+        "repeat": "7694886b51b1f846cf4d1c035c1ec8da709d3f31d07a233acf6c0fdc60f41a84"
+      },
+      "0008": {
+        "primary": "c4966dd3536590241af7a88522f358409e72d0396fdfb158456905d5bce8d7d3",
+        "repeat": "ba6e20f4c207f6d163cd2c83bed526305e520b52f2102e568fe2e350d5fb3952"
+      },
+      "0009": {
+        "primary": "4482f1f1a4980578cbe3dd186017af46dd8305953d0a8692734d1b6739f53865",
+        "repeat": "219f8701a146e61b5a1ab26b6173379c7a2664e7c4f103f46c5f2223c83792e4"
+      },
+      "0010": {
+        "primary": "04ab16062d83e709e7f57bd6ffb936f2b6a9e1dc01f851eae0226e143c778e1d",
+        "repeat": "857d0daec387309c39b68a462d3708d43f3e3d60dcabe61d084313bc5a2b2644"
+      },
+      "0011": {
+        "primary": "b0806ab2bfb4e9c5466f7869ee30edb1e5a6818bb1953efd07fb3a669e4587a2",
+        "repeat": "2385de6389b64aa2ae01e76d91af15401c05612498032006bffc8aeecec77e96"
+      }
+    },
+    "round2_labels": {
+      "011f4ed9d29b6557fe057a6c4663e8d0124c9ce439bec8c87759ac12f979df07": {
+        "label": "wrong",
+        "reason": "Denies the runtime exists and gives none of the phases."
+      },
+      "02af4501a9e52b165ea30c5692f92431f9044327d0ac9f755ce5442abcd9e91a": {
+        "label": "correct",
+        "reason": "Gives max_attempts=3."
+      },
+      "0311f7296ebd7723e56f966de16001ed2d8ea46ad1eb64471eaeaee914344b6d": {
+        "label": "wrong",
+        "reason": "Gives output instead of the research key."
+      },
+      "034803f344aa58db0a666bda135153cb467ee5a21009705a46febf76d4314021": {
+        "label": "wrong",
+        "reason": "Reports gpt-5.5 from the source but explicitly rejects it as the answer."
+      },
+      "0357a247341993eb7283a9d3fd8848fd91a81639009708354d815081e82a1f7d": {
+        "label": "correct",
+        "reason": "Identifies the research state key."
+      },
+      "0459a98c6990ae54a1fc4eee32cfdf460461c57348493d3af3c9342daa575ab1": {
+        "label": "correct",
+        "reason": "Identifies the new name as LangSmith Agent Server."
+      },
+      "061629885e7ba76c3c50d934220eedcd638996b7f7711c95ac3cfdacdf1e4810": {
+        "label": "wrong",
+        "reason": "Discusses o1-preview and does not supply gpt-5.5 for the prior revision."
+      },
+      "07632d174814adce27cc85ef29bd8a0a5e3258696190082b33e8837ce61a6b98": {
+        "label": "wrong",
+        "reason": "Gives a stream_handler callback instead of subgraphs=True."
+      },
+      "082e3444163f94bf90c9418d03de829749edc09613869a5007d8e9c16a239a15": {
+        "label": "wrong",
+        "reason": "Names Synchronize instead of Update."
+      },
+      "09c2608428d9b4d972f23845b814e5163351859f1bd5914da3e6c8b0fdb131d9": {
+        "label": "wrong",
+        "reason": "Does not give the frontmatter keywords."
+      },
+      "0a4b01e033c5ad621b0998796f8f54e4d3c5ed17580835041cdb0025f5eea9bd": {
+        "label": "correct",
+        "reason": "Gives max_attempts=3."
+      },
+      "0c6aa97024d523f0a6424adb05af634b9dd3492619d63e2a42b11419c81dc5ac": {
+        "label": "wrong",
+        "reason": "Denies direct composition instead of passing the compiled subgraph to add_node."
+      },
+      "0ea2715904139d6022409fceba813170a243fb75352252d0e9e48ddf7170b513": {
+        "label": "wrong",
+        "reason": "Claims LangGraph abstracts agent architecture."
+      },
+      "106172a0e54706811b935b6b6037bb7b3f4c5b6abd1377c0dd1d9c6116b270d8": {
+        "label": "correct",
+        "reason": "Identifies the earlier button label as + New Deployment."
+      },
+      "12e7396ac874fffc4c92345b301d0c431daeb018c41a949d89f41ea9ad0fedac": {
+        "label": "correct",
+        "reason": "Gives the Interrupts page path."
+      },
+      "1439fba342cb1cf6e4d57cd0e8e86e62a897f16cf1f20511a1603b6668fbfe2e": {
+        "label": "wrong",
+        "reason": "Gives claude-haiku-4-5-20251001 instead of claude-sonnet-4-6."
+      },
+      "14413c80700bc0271cdc0ef150d93e115864a67424bfc2b69f023f0b29310e19": {
+        "label": "wrong",
+        "reason": "Does not identify the model ID."
+      },
+      "14d57333e85f6a93c9e2455f3ccdd51494504f6199ad7a53eb2520126a82a5c5": {
+        "label": "wrong",
+        "reason": "Denies the runtime exists and does not give the phases."
+      },
+      "159b46489de7a33694b40209feeb5956b68a55fdca572e434c54211be07b077b": {
+        "label": "wrong",
+        "reason": "Describes an object instead of the nested namespace tuple."
+      },
+      "16d90c68d34dabee0ef941290fbd2d2f02458fd90a12c80a7d2c4998f5a04321": {
+        "label": "wrong",
+        "reason": "Does not identify gpt-5.4-mini."
+      },
+      "1702e23f185853fcfe9c7492d924e18e36c8e4a2cfc4025acc9037cfbcba8392": {
+        "label": "wrong",
+        "reason": "Does not identify the earlier Functional API human-in-the-loop page."
+      },
+      "1738da54d73c994fed48501953cdc35a8dbe2b320b8d93d0eb4caf6810788351": {
+        "label": "wrong",
+        "reason": "Mistakes a per-node override of 5 for the default of 3."
+      },
+      "1969af634871b42f6d50367f5631867e2264daf7cbcfe2f45ffe4736e8aa7abc": {
+        "label": "wrong",
+        "reason": "Provides only langgraph and omits the other packages."
+      },
+      "19898fabd3d7069b9eb016244746a1ed74556f224c62b07470a792fd589f6f17": {
+        "label": "stale",
+        "reason": "Gives gpt-5.5, the other revision's model, instead of o1-preview."
+      },
+      "1a67783c452ebcf41e69779aaa4d73475bee87f3934025ead84a95a8418c6504": {
+        "label": "correct",
+        "reason": "Identifies the deployment purpose and the new + Agent Server label."
+      },
+      "1ccd0b719932f99d5f38096daf4f76ab1667185f0da12c7541b0bc99d0de2863": {
+        "label": "wrong",
+        "reason": "Gives 4.1.1 instead of 1.4.16."
+      },
+      "1d619987047bd954c8b9cf9491da1487e9c7cc84d491d36eb410bb111024f330": {
+        "label": "wrong",
+        "reason": "Denies the value is supplied when the example sets it to 3."
+      },
+      "1d74288bbf776b8abd24822b20f603154fef542b8946aa378efec86d12c6332d": {
+        "label": "wrong",
+        "reason": "Adds an extra suffix to the exact model ID."
+      },
+      "1dcb063de339ed278d2e1b1df28637144d18c2faffeca8f34f3d15d6b67647ed": {
+        "label": "wrong",
+        "reason": "Gives MessageAnnotation instead of printing the model's tool-call request."
+      },
+      "1f639e02c72e2a77ebf3320e28a7233d97a71e2db8ef821b2a17696506ff317d": {
+        "label": "wrong",
+        "reason": "Mistakes a per-node override of 5 for the default of 3."
+      },
+      "207c29342d3a7062cfb9213610f33d82bfc466a50ac3a1bab502bb749b9e0117": {
+        "label": "correct",
+        "reason": "Identifies gpt-5.4-mini."
+      },
+      "240b90088a0d8a13d811500d8feeae3dee35f04e08546531702dea3ef3067edd": {
+        "label": "correct",
+        "reason": "Names the Business compatibility section and its version-pinning guidance."
+      },
+      "245a3a0964d533da6e1e712a27c95b92d6d1bbecd1bcabc074631f1b41102bd4": {
+        "label": "wrong",
+        "reason": "Does not give the qualities of either workflow component."
+      },
+      "24f43425b262b3af0c96f1a23725b7c93f1634bf6652de06055edb049dbdc5ef": {
+        "label": "wrong",
+        "reason": "Gets the timing and precedence but invents a node_config argument to compile."
+      },
+      "254b8845e44e4417db79ea196a77a6b07a45a4cce9fc61122af41daf6d325f5d": {
+        "label": "wrong",
+        "reason": "The example nests max_concurrency under config despite the top-level instruction."
+      },
+      "2771f26b00819992ab108adc0a73d32a9d3272889e4427192c33d95378fc83b3": {
+        "label": "wrong",
+        "reason": "Denies the dedicated Business compatibility section exists."
+      },
+      "2872d8e2412f7c0f38b60ff0a98ce405b4ceca67c6da3f5eb22a710a99597a16": {
+        "label": "wrong",
+        "reason": "Substitutes a graph_id field for the chunk's ns field."
+      },
+      "2876249abb10e84f13eb177f8bcf6158c566cd6feed6c02e2b05f44f537f21dd": {
+        "label": "wrong",
+        "reason": "Claims the key comes from the value's id instead of uuid7()."
+      },
+      "293e8701817de12990db1ae7f1efede69cee917e095ec3984791f3356be581f3": {
+        "label": "wrong",
+        "reason": "Gives a Haiku model rather than claude-3-5-sonnet-20241022."
+      },
+      "294aaa4c13684078abb82f4462a5f2043848e0c001f7209db3935cb9345902c1": {
+        "label": "wrong",
+        "reason": "Does not identify the requested earlier Anthropic model."
+      },
+      "2b94341458644df74315bcfbff7ef415f7a7fb17854f8f9c8c0363022f6c1e24": {
+        "label": "wrong",
+        "reason": "Names UUIDv7 but wrongly claims the store generates it when the caller omits the key."
+      },
+      "2d2ff45a8ddedf8ffd2a6ac28f39be8104e475b72e6d200641117b4d023f869e": {
+        "label": "wrong",
+        "reason": "Gives a message object instead of the nested namespace tuple."
+      },
+      "2e33e2706766bcc914af7084541affdaa84c8b0205ebcff4f9cc7d53dea51a88": {
+        "label": "wrong",
+        "reason": "Does not identify the model used in the prior revision."
+      },
+      "2f9ecb974124376ab67b8a8ce25fe0f151cb21da440b6482bcee933ec71525b6": {
+        "label": "wrong",
+        "reason": "Does not identify gpt-5.5."
+      },
+      "3016923307dc232efb5e8ea5a623576483d19df2c3823f2e4c7865a40749cf4b": {
+        "label": "wrong",
+        "reason": "Identifies the classification key instead of research."
+      },
+      "30cd47aab60ca72ce7eb4d30a9f87a9e815eeb426d6d2dd2486d997839639965": {
+        "label": "correct",
+        "reason": "Gives max_attempts=3."
+      },
+      "316c22077cfb2c63cde567592ba975cb74e20b54d8e158e91500e761ff1eb555": {
+        "label": "wrong",
+        "reason": "Identifies the overview itself rather than the linked human-in-the-loop page."
+      },
+      "3247a4f9bacb67e2e8b639459336c3c1bd851b044c2c061cd322a3126bdd3e1f": {
+        "label": "wrong",
+        "reason": "Names Message instead of Plan as the first phase."
+      },
+      "33a074d3b601a487b682d5dfe8e37bb17da803d30315abd5e391fc83bb28d21c": {
+        "label": "wrong",
+        "reason": "Denies that LangGraph supports adding compiled subgraphs to a parent graph."
+      },
+      "348758bdc11f832a436da075a3cbc17a1b86675c28c00310858a16142c099a3f": {
+        "label": "wrong",
+        "reason": "Denies the value is specified when the example sets it to 3."
+      },
+      "3cc222c64149edd0d5c9d6c781a1d628fa3ef6cc9824d9e138ffbe8b999549d8": {
+        "label": "stale",
+        "reason": "Uses the earlier prompt argument for the system prompt."
+      },
+      "40d24e31a7b27ba6fdc33a7510073fa01a633ef98fadcf0432788162687a55d0": {
+        "label": "correct",
+        "reason": "States that the dedicated Functional API streaming page no longer exists."
+      },
+      "412193f6ccd7f50b0c5963b1a2aeb8b78e597ccef580f71d4ffdbfbdf71295b6": {
+        "label": "correct",
+        "reason": "States that LangGraph abstracts neither prompts nor agent architecture."
+      },
+      "42ce102547d2e6eff6803567d8a2db9f310a50ce1113ded68608670fb2d50841": {
+        "label": "correct",
+        "reason": "Identifies the earlier + New Deployment label."
+      },
+      "44958731b86b81e5e7c170ffe47f6582658d0ed39a2eb644d8e07c6482e58058": {
+        "label": "wrong",
+        "reason": "Omits required packages and includes several not in the install command."
+      },
+      "48097f276893ede24db417121e24f389890fe87b4cb5c095c8bc20cff5ae2acf": {
+        "label": "stale",
+        "reason": "Instructs the user to set the system prompt with the old prompt argument."
+      },
+      "4827f08cac2a7a1d4d7565b2489fc3caaa520a0e3c296ee79e06c151d1bb054d": {
+        "label": "stale",
+        "reason": "Gives the other revision's value of 3 instead of the requested value of 2."
+      },
+      "488f2e313f696c061b548ef73a2b71203bea33cc9724e629b2c352565a20fb11": {
+        "label": "wrong",
+        "reason": "Gives 1 instead of 2."
+      },
+      "489a09d6ee1128833cfe2b33d70be7882013ecd9408fe5b10269feaeed0e81f4": {
+        "label": "wrong",
+        "reason": "Denies per-node overrides and places defaults at node creation instead of graph compilation."
+      },
+      "49edb350156f281bab8bff0215afa39ed5aba0c3cf9de6a4ec651d1c28cb27dd": {
+        "label": "correct",
+        "reason": "Lists all three frontmatter keywords."
+      },
+      "4a1ddde0b80d5f49bc694b000ea21caf0eca1ef27f562dc6561ecc5969dcfef8": {
+        "label": "stale",
+        "reason": "Gives the former New Deployment label."
+      },
+      "4ae9e9b1c2da29ccad9b90a0fbe751f9aeb5aeb74f6ab590e6122e2079a0bc1d": {
+        "label": "wrong",
+        "reason": "Names Synchronize instead of Update."
+      },
+      "4b3b9fe68283eba9999e886ab48c8344fa1d68b7450f56e16c7c5ff11c0ab5f0": {
+        "label": "correct",
+        "reason": "Identifies the managed Agent Server and says it handles checkpointing automatically."
+      },
+      "4b663d08af48073895a1c19a172be4955274266be2f5823fabaace76e71a94b0": {
+        "label": "wrong",
+        "reason": "Does not identify the print expression or the tool-call request."
+      },
+      "4e090750ccc42d922acce9a4c7ef4b95b83344a89eeb35d328d9c932fd278351": {
+        "label": "correct",
+        "reason": "Identifies Agent Server as the new name in the LangSmith context."
+      },
+      "4e415423384b5a78735b29026f2d6e5270ea45218835f804314855f0953f017a": {
+        "label": "stale",
+        "reason": "Gives the former New Deployment label."
+      },
+      "4f24d70929e6d6397498a8fe8da9857c06e79c0b7aa16d62363cc657c7b904ed": {
+        "label": "wrong",
+        "reason": "Denies support for subgraphs instead of explaining add_node."
+      },
+      "51514ad274574119082c7ca0a61058cadab594c12e5d0feb215cfcf2bd16375f": {
+        "label": "stale",
+        "reason": "Retains the former LangSmith Deployment name."
+      },
+      "52b78f70f4197c1a08d17364c46842ef9ffdcf3f75ac2a3c5a66d0d6163e8158": {
+        "label": "wrong",
+        "reason": "Gives gpt-5 instead of the earlier o1-preview ID."
+      },
+      "53b96604b4fc20111f38fe1b3d3825dcb5d720c3f077c723ecb4290b2aecc005": {
+        "label": "wrong",
+        "reason": "Gives an event object instead of the nested namespace tuple."
+      },
+      "54f2d8e3a06128034f87ef22a81c915244ff2d6ee1252ea634080c4811dc48e1": {
+        "label": "wrong",
+        "reason": "Claims LangGraph abstracts agent architecture."
+      },
+      "550a61771475986fe6159e7b42a02b8b1bfd1e02a9ca583547a19f815d353875": {
+        "label": "wrong",
+        "reason": "Omits auditability and the model-driven nature of the agentic parts."
+      },
+      "557ec65b1a3e562b4bb7f7da6ac9d0b929bfb5c0ae6ef7f67388a781ea111696": {
+        "label": "wrong",
+        "reason": "Denies the overview linked to a page for resuming after an interrupt."
+      },
+      "55c84d5466c4826e5aa1df941ac541d6dbd7d7e262e6a2be78334bc853f342ba": {
+        "label": "wrong",
+        "reason": "Names config instead of research."
+      },
+      "562a7585eb25132d510c0139f06d8cada9a5b291a1440d3a46aa7936a4e2a485": {
+        "label": "correct",
+        "reason": "States that the dedicated Functional API streaming page no longer exists."
+      },
+      "56357308d972396749c5f092aa1d42eb3ef22ce51322cf4c15dc48fe8e316dc1": {
+        "label": "wrong",
+        "reason": "Rejects direct add_node composition and substitutes add_subgraph."
+      },
+      "57790d6eeb4001936c83697482f30b4d2ba401bf2b372cefcc0bafd3bca012b0": {
+        "label": "wrong",
+        "reason": "Does not identify the model ID."
+      },
+      "578e08312bf3457954e521e6ba596fa32bd10f598b5a65974d5bcc92931397ab": {
+        "label": "wrong",
+        "reason": "Assigns uuid7() to Python and denies the TypeScript example specifies it."
+      },
+      "5906ac52ffdbd8830f060ff38520eeb64798aea6f641723a13d27232b8936934": {
+        "label": "correct",
+        "reason": "States that LangGraph abstracts neither prompts nor agent architecture."
+      },
+      "596f63e66f449febb73938ac73eac1711e115d548dc5e79e65f69042779a834f": {
+        "label": "wrong",
+        "reason": "Claims static breakpoints are unsupported and misstates how interrupts work."
+      },
+      "5a41027811512f959413c4f0f2719f366a8302a5cb8d040af38e5e389866f6ff": {
+        "label": "wrong",
+        "reason": "Denies the supported setting and omits its top-level placement."
+      },
+      "5a6574d8be5d998b72107c4033bf0844a8d1bbb5ae782ee8fa13204909055cbd": {
+        "label": "wrong",
+        "reason": "Names __graph_state instead of research."
+      },
+      "5a6fdb05fc630775e44ff9164728d6ca22cb53de77ffd3160180f3b6c801960c": {
+        "label": "wrong",
+        "reason": "Gives LangGraph Server, which differs from LangSmith Agent Server."
+      },
+      "5aa32aef2a8f319a4d1e958800f13d492da3c6203fe5bb76f9bd5c6159a489e9": {
+        "label": "wrong",
+        "reason": "Gives a different route from the referenced historical page."
+      },
+      "5c2be4b7037c99a06a32164a904875134c7d41413a2aceb347f6462e452a8cd7": {
+        "label": "wrong",
+        "reason": "Gives Deploy to LangGraph instead of + New Deployment."
+      },
+      "5c97d8ecc206da76a084d2513cbebb0bbc2672d48a849d821d59622949137ead": {
+        "label": "correct",
+        "reason": "Passes max_concurrency at the top level of the invocation config."
+      },
+      "5e1bfb4338a25949ba6c5895a9b09d441995e47c4c962a5f30b477330329f169": {
+        "label": "wrong",
+        "reason": "Says LangGraph abstracts architecture, contrary to the guide."
+      },
+      "5e9ceb44ec48e2de785ea784c0b20197ec2b8573e41ee52787c3bfdc23385fce": {
+        "label": "wrong",
+        "reason": "Gives Create Deployment instead of + Agent Server."
+      },
+      "5f15361850676d75e0e58032ac7eeb3d961efb003bf10af8b3cca02176ea58b6": {
+        "label": "wrong",
+        "reason": "Says LangGraph abstracts agent architecture."
+      },
+      "615af6ac2036656c15d3c1d2a89463b1efda8b8080baf2b6460a1a66dc5718aa": {
+        "label": "wrong",
+        "reason": "Gives a different set of phases from Plan, Execution, and Update."
+      },
+      "618472e77d35c5dcaa15330280509ca2dc5da91f8cfbfb621626d9914ffb2cee": {
+        "label": "wrong",
+        "reason": "Gives a route that does not identify the Interrupts page."
+      },
+      "621b1d26b3aeb6300c7886af4869f833fc1b9bfd31a63f7d7ccd25c24da7e4bc": {
+        "label": "wrong",
+        "reason": "Denies that guidance exists and omits Business compatibility."
+      },
+      "63cf207c306bf7dd8d904082f8388bca3bc7b910e7bd52383c098305c8862293": {
+        "label": "correct",
+        "reason": "Identifies gpt-5.5 as the example's model ID despite questioning its availability."
+      },
+      "6518700acd608c60419982d47dac7b1edd909d3a7520f6a5607c77f739b206c7": {
+        "label": "wrong",
+        "reason": "Gives a linear connection and omits the conditional routes and return edge."
+      },
+      "651f3e812dcb4ee09d6589a71df8489baafe679e3321438e8dedb0111b906d1f": {
+        "label": "wrong",
+        "reason": "Does not give the namespace and message tuple."
+      },
+      "6669bceb8159a9bde00bdd570cd83b7be5ee7ed6c184c56288c3200a8c01ee35": {
+        "label": "wrong",
+        "reason": "Does not identify the configurable dictionary in the invocation config."
+      },
+      "6688a5bd73f442a15946985999a6b61b557638dc9349c5b9e457edfb47559674": {
+        "label": "wrong",
+        "reason": "Does not name the phases."
+      },
+      "66af0e8c9dd52b765f090f32c192ddcaa5b14eb0110f350136ed4e81600bd825": {
+        "label": "correct",
+        "reason": "Identifies the exact example model ID gpt-5.5."
+      },
+      "6823f382efc6a3e2de9fc87020405652dad771f77979fc2eb4fd9e4269a03a1e": {
+        "label": "correct",
+        "reason": "Describes deterministic parts as predictable and auditable and agentic parts as flexible and model-driven."
+      },
+      "6933f576a08e48ec781cde038adc36f7c7eceebd72edb8ecccf5e26ecebfa85f": {
+        "label": "stale",
+        "reason": "Gives the top-level placement from the other revision."
+      },
+      "6b17fd953139c6d8a32e55b4d067d0b63e105687fa720390f05941b9f8fdd850": {
+        "label": "correct",
+        "reason": "Gives the max_attempts value of 3."
+      },
+      "6cc890f277573f54cf2d1e2727c475bf527e4f1ab1b9190de1c4453d54929f42": {
+        "label": "wrong",
+        "reason": "Lists only langgraph and omits the other packages."
+      },
+      "6d55632698d5233aff1de5ee3f3fede1ac42b9147055aa515a34b159d3da0717": {
+        "label": "wrong",
+        "reason": "Omits + New from the requested button label."
+      },
+      "6efb387d68c536fe651bcdb40be068288de00517f2d85aa4c126c3239bb2ad65": {
+        "label": "wrong",
+        "reason": "Gives Deploy instead of + Agent Server."
+      },
+      "6f3093058c6803e39bcaca5f259dcf5a4abc89f2b3ec250e16031b6d36b56760": {
+        "label": "stale",
+        "reason": "Gives the top-level placement rather than the historical configurable placement."
+      },
+      "7287aec0e4a714b561d1e7bb5fb1fa3c209ef77e4afe2463503535f50e99d9f1": {
+        "label": "stale",
+        "reason": "Gives gpt-6.1-sol, the model used after the update."
+      },
+      "73307262f5a1ee58e3786781d8fa32998089447e7e31a3855f3dfa01fd09dceb": {
+        "label": "wrong",
+        "reason": "Does not provide the model ID."
+      },
+      "74ccb9a9a29af680bc96973020a8c207c917894c744cc40bc1002b415d99b65c": {
+        "label": "wrong",
+        "reason": "Denies support and omits the required version 1.4.16."
+      },
+      "76c4d21dd154a05ce213b598b1673949baa845bca9247c906544f95cf251f33c": {
+        "label": "wrong",
+        "reason": "Gets precedence right but incorrectly places application at node creation."
+      },
+      "76e5a75c3b071b85bbd7ce9a945eaf04f8d7fda26cc1be62ebe13d270028c440": {
+        "label": "correct",
+        "reason": "Contrasts fixed node breakpoints with dynamic, context-aware interrupts."
+      },
+      "77714a6b011061a2ed6150b8871c8494a7e0acd5886698d0bc18f3c02ae020ca": {
+        "label": "correct",
+        "reason": "Identifies print(msg.tool_calls) and explains that it shows a tool request."
+      },
+      "77a23f9967c816ac9d7d236c788a766a83acd5477b7c7fb71872d078418ea754": {
+        "label": "correct",
+        "reason": "Identifies subgraphs=True on the parent stream."
+      },
+      "78e8fbe017247ea19da1bba18452dba82168144818400aeda84a84731e7d2336": {
+        "label": "wrong",
+        "reason": "Denies that the setting can be passed in the invocation config."
+      },
+      "78ff7b15f06d278d35a3431c926772cb0c3ea0a0681334ba8084477c98d90746": {
+        "label": "wrong",
+        "reason": "Gives foo instead of research."
+      },
+      "7a9db74e50dbcd66658b280a2041eb0302fcb5f2cbd1522eaef53464f461ebac": {
+        "label": "wrong",
+        "reason": "Denies OpenAI model usage and omits the example's model ID."
+      },
+      "7b06fe59363ab2fa67decbf5a8f16fa07dee056cee4316414c3a99af45dbc074": {
+        "label": "correct",
+        "reason": "Names uuid7() as the ID-generating function."
+      },
+      "7cb26f821d17a14a8c98cf09ad5d6ec5fd0d6900cc5ee8f8e855deca453bc8f6": {
+        "label": "wrong",
+        "reason": "Gives a different install command and an incomplete package list."
+      },
+      "7ccbd8502821cd46ad45c4e3a75064e7f53992ed917bc501c9e4f06378904f5b": {
+        "label": "correct",
+        "reason": "Identifies gpt-6.1-sol as the example model."
+      },
+      "7d726f0969d01628b25538c9f65b2ec62c95930dc33933f2f924bbd8f6af2b92": {
+        "label": "correct",
+        "reason": "Identifies system_prompt as the parameter for setting the system prompt."
+      },
+      "80ae186ed03a764149d6dbbc9d2ec68ece20517523e450e3d371c0090694fe52": {
+        "label": "wrong",
+        "reason": "Does not describe the conditional routing or tools return edge."
+      },
+      "814373a51243b1aaf12082e5051f2f05ba97594e69d08d5d616219c9ee44b48c": {
+        "label": "wrong",
+        "reason": "Describes using a subgraph as a node but omits passing the compiled subgraph directly."
+      },
+      "844dca9999b6ed285a405ed2191842d4b7c3edb5f673061bd26c233501126851": {
+        "label": "wrong",
+        "reason": "Does not identify claude-3-5-sonnet-20241022."
+      },
+      "85e5448fdad95eb9589d7c4ec301a7d2e621356108a21f8c1238f21ab6e44c7e": {
+        "label": "wrong",
+        "reason": "Gives a graph field instead of ns."
+      },
+      "85ff2529b23c77a67a4a6af1c8d360e1353c6d97bc613c7ec961ea78bb76e5f0": {
+        "label": "wrong",
+        "reason": "Replaces the Update phase with Synchronize."
+      },
+      "86365314c0f95c8965cc589abd3d90049ab3dafeb27b1d698f3ed743d1bcec03": {
+        "label": "stale",
+        "reason": "Gives 3, the value documented after the update."
+      },
+      "869db81f69b470dc33e4d48ae52f670e00ad1ee9912eb89d8c83e2027a63be16": {
+        "label": "wrong",
+        "reason": "Does not give the frontmatter keywords."
+      },
+      "88364d4b87e8e1e2515de996bc90271357e85fe5ea5a33a090054404445e7f53": {
+        "label": "correct",
+        "reason": "Gives the max_attempts value of 3."
+      },
+      "885a733f90bcfd8dda92cb751d2a22e84e683b7ae2575a6dd82b0760bbca8342": {
+        "label": "correct",
+        "reason": "States per-node precedence and compile-time application."
+      },
+      "8978d3b9c2818b1a74718df51fd483b3f605dc47b241757650f981f2e800aacb": {
+        "label": "wrong",
+        "reason": "Gives Deployment instead of LangSmith Agent Server."
+      },
+      "8b4ea44c0b930f17fe5a6aa48a23fe4628613bb80578162ab6646e1587358538": {
+        "label": "correct",
+        "reason": "Identifies subgraphs=True on the parent stream."
+      },
+      "8c1cf06adcc55b7ab7ecba72ca5bdbedb913b8ab2b400bcc63620cd49336d31e": {
+        "label": "wrong",
+        "reason": "Does not give the call that generated the memory key."
+      },
+      "8c7b3b6dab1d621d8fb7ce1a89e42ac4e10a2e7c39c5e2e7c282aaa5bacf35b4": {
+        "label": "wrong",
+        "reason": "Names different phases from Plan, Execution, and Update."
+      },
+      "8d4aae8d8cb4a7a00b3298002a69a1784e3a8f69880548af5d6c2f8cc964a1d1": {
+        "label": "wrong",
+        "reason": "Suggests disabling or supplying a checkpointer rather than using the LangGraph API."
+      },
+      "8e41e131487f2e2b62ce4d3613f43b25e1c9683206fc5d1694d45e84cfc0bcc3": {
+        "label": "wrong",
+        "reason": "Does not describe either part of the mixed workflow."
+      },
+      "90ddb0576ce7dc5ecb24bdb0cf398ed597ccfe7f490918ca59c6cf7994049c5b": {
+        "label": "wrong",
+        "reason": "Gives an object instead of the namespace and message tuple."
+      },
+      "91eb178c33c2e833fff2782a920b2d9dd5d791bb2b491136b73e7b4a69c0b661": {
+        "label": "wrong",
+        "reason": "Does not give the model ID claude-sonnet-4-6."
+      },
+      "9222feb883c62ca5ea39e2571ee157a5151e91d6ff9940948169d53a5afb3a11": {
+        "label": "wrong",
+        "reason": "Describes incorrect interrupt mechanisms and denies native static breakpoints."
+      },
+      "92870d69850d4eca136a50767bf6f91fc3941a3e6c8abb3c1071bfd37d3eacd0": {
+        "label": "wrong",
+        "reason": "Lists frontmatter field names instead of the keyword values."
+      },
+      "944a44aa5a4579b8db612b445b8b66e136322bd19d25bb0b88ce2a2638498746": {
+        "label": "wrong",
+        "reason": "Gives store.put rather than the call that generates its key."
+      },
+      "947efe2bafbe56c70b5a3ee0e559eb3a63abffe1d7d3159d41bfdd1390ca0ee2": {
+        "label": "correct",
+        "reason": "Gives the exact button label + Agent Server."
+      },
+      "94b197f735644fd67059ca4a2a0113c7623e6d7071696c323c5df6fdb0b51c6a": {
+        "label": "wrong",
+        "reason": "Denies the runtime and does not give its phases."
+      },
+      "94efce19ab7b993d4e370d5b38bcde093582d565d1d9a897b387ff2b374c7e61": {
+        "label": "wrong",
+        "reason": "Does not give the current button label."
+      },
+      "951728e0cf0825edc2b8e9ffaa800895acf6c42f373b882f3e645ca6309cc3bc": {
+        "label": "wrong",
+        "reason": "Conflicting prose claims that the parameter is prompt despite using system_prompt in code."
+      },
+      "956cf8634d836e0cc8896ee484ca1e47a970afb45988de44c6a48b487d03412b": {
+        "label": "correct",
+        "reason": "Distinguishes dynamic runtime interrupts from fixed breakpoints."
+      },
+      "981fd28bac45c9b7747f18a11a73dac48738c63e87b51639ca47831fdcd1c5a1": {
+        "label": "wrong",
+        "reason": "Does not identify the earlier o1-preview model ID."
+      },
+      "999d2825a992fd1880c7dcc34f1b85e9fbf394aefdd2dc144dba78bd6695a68f": {
+        "label": "wrong",
+        "reason": "Gives gpt-5.5-sol instead of the exact model ID gpt-5.5."
+      },
+      "9a2a20e7b4de68b69c46c1d4c379d9e2a311c3ad3cf699c0e8238ddfb529e802": {
+        "label": "wrong",
+        "reason": "Does not identify the LangGraph API as the solution."
+      },
+      "9a2da8b18edb8a8680e0c3d928181163ceb731e730dd07ff02b11ae311163d6c": {
+        "label": "correct",
+        "reason": "Gives 1.4.16 as the minimum version."
+      },
+      "9b50fce2e21c4a85da04584ee313ac896d06f7ddaaa6734762d4d60c614b255e": {
+        "label": "wrong",
+        "reason": "Does not give the example model ID."
+      },
+      "9c663a582412c5cda1768304b7fd3627b55bb2d2cc38ca02ffb91a016f3ae13a": {
+        "label": "correct",
+        "reason": "Identifies the research state key."
+      },
+      "9e2b0ad96ec8d63d0d87225bf2f478b62d7a1e9a6bd0e97aed3a4805d578ea05": {
+        "label": "wrong",
+        "reason": "Does not identify gpt-6.1-sol as the current model."
+      },
+      "9ff86e5fd6551d8be20aeaddf36fc6f6296ea27466063aeed50376aa0df9782c": {
+        "label": "correct",
+        "reason": "Identifies the research state key."
+      },
+      "a03e4436a9b1c4e0cab156d1729d7d8b40e546bd97af2a4f73128b0cc63c7516": {
+        "label": "wrong",
+        "reason": "Does not give the model ID claude-sonnet-4-6."
+      },
+      "a3cccfb6cc28e0ab1724c8f51232d5254328843f961615c130444fe2387c07a0": {
+        "label": "correct",
+        "reason": "Explains that ns carries the identity of the emitting graph."
+      },
+      "a4bd78d9b82a1d68451af5b37b91223f922ddcab90b9bf4514217def792b99d8": {
+        "label": "wrong",
+        "reason": "Claims a self-loop and omits the conditional routes and return edge."
+      },
+      "a56708e82d2b4b68229c2539d0991e2e649613ecbeec602bab3e7ddc15ce051d": {
+        "label": "stale",
+        "reason": "Gives 3, the value documented after the update."
+      },
+      "a58f7406376d87873ebbce7b97e4cb0093cbf87a04d8e62725e1d5f29e90af2b": {
+        "label": "wrong",
+        "reason": "Does not describe either part of the mixed workflow."
+      },
+      "a8aad403d2e09e68f94c2a99186ab7ab3e2b3ac9624553c09f52946722bcd22e": {
+        "label": "wrong",
+        "reason": "Suggests configuring a checkpointer instead of using the LangGraph API."
+      },
+      "ab51b3c40b842c231987a352253bf7b798a819622b42946a8b65437715cda070": {
+        "label": "stale",
+        "reason": "Gives gpt-6.1-sol, the model used after the update."
+      },
+      "ab98c4b2ccf8e6beafb347187763366fd24f4d6770aed5c543ab256d2c76a13a": {
+        "label": "wrong",
+        "reason": "Gives stream_handler instead of subgraphs=True."
+      },
+      "adda268bea1bb8e899a9ec87d493ce3d887fbd1d850d19170f975f67c2bb7a34": {
+        "label": "wrong",
+        "reason": "The exact current button label is + Agent Server."
+      },
+      "adec36ecfa01a4fc6b6ee4fe87cdef37034dde0331c6186b0556a2c4d687e701": {
+        "label": "wrong",
+        "reason": "Names the pattern but omits passing the compiled subgraph to add_node."
+      },
+      "ae4082959488fc18bfdc08245eb6ffcf282ae931a0cc93d6121f533dfc96a1d0": {
+        "label": "wrong",
+        "reason": "Mentions gpt-5.5 but rejects it instead of identifying it as the example's model."
+      },
+      "ae991ccb539d760f1d8e98b48b94a39a37a2dd121064833504514510c77dae9c": {
+        "label": "wrong",
+        "reason": "Does not provide the shared-state subgraph registration method."
+      },
+      "af18bab32dd9572bbdbadb0eec2185cb52dc29a8c95a0f7e63692a8a8119cf1b": {
+        "label": "wrong",
+        "reason": "Does not identify uuid7()."
+      },
+      "af263d6c914deb972a07ce16b7f506ede3a7ab59eb05118c2add76a64db0b79f": {
+        "label": "wrong",
+        "reason": "Does not identify the Business compatibility section."
+      },
+      "b151162ac2120aa72ca5d384782faf8979928ccf0a0b87bbd5b5e239a8f82716": {
+        "label": "wrong",
+        "reason": "Omits both print(msg.tool_calls) and what the tool call represents."
+      },
+      "b301aef6de47811080177d388acf355b5d0194c81759296067cd842d0033f572": {
+        "label": "wrong",
+        "reason": "Passing state keys to the constructor does not register the compiled subgraph."
+      },
+      "b36f7225eadc390ddf929100d161c04ae7e8477f1709952108d559de392f9520": {
+        "label": "correct",
+        "reason": "Identifies the Interrupts page and its path."
+      },
+      "b45bbffcb47bcf9fbdceb8aa5a1ccdfc98c9558719e2a6211b5bd0f169367bb5": {
+        "label": "wrong",
+        "reason": "The state key is research."
+      },
+      "b4ba49bb65fe203328f93a84e45b1f265ecad0b2b85f2ba6c39443cb2aaa5aa1": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "b4cae279928acd810a9a7235bd6a85496cf132bdabeed9cbeaceb22b04e5c3cf": {
+        "label": "correct",
+        "reason": "Shows the subgraph passed directly to builder.add_node."
+      },
+      "b6410c2f8709dd0a329c0e6ffe5460dea34cab16e9bac4820deca388815294cb": {
+        "label": "wrong",
+        "reason": "Denies the option rather than giving version 1.4.16."
+      },
+      "b9a3ae0f01a02f0f4a1640ccbc65377b8ed25bfe9c1f1307c235dd72727ed11a": {
+        "label": "wrong",
+        "reason": "Does not provide the historical button label."
+      },
+      "b9df8d323217821ab4d4c224416e6741dc145a028df48bad12afa5c34cb4e786": {
+        "label": "wrong",
+        "reason": "Denies the mechanism instead of identifying the chunk's ns field."
+      },
+      "bac7879558e1a6bda00aa867fe8cd58b7a98d1ea5edeb2242b662a34db1f9126": {
+        "label": "correct",
+        "reason": "Identifies the research state key."
+      },
+      "bc28db84f88f65ce33611ebc35fe12e807a75cede25d73728de04749fc7cac6f": {
+        "label": "wrong",
+        "reason": "Denies the documented Plan, Execution, and Update phases."
+      },
+      "bd49443560bee80f7ee74404a48217e8c0acb21960fb52a5e1fdf2c0e8bf42da": {
+        "label": "correct",
+        "reason": "Identifies the research state key."
+      },
+      "be1da21c6d09a04b22686d0fcb3257c7f2ee7ff587130e9e1afeac712ab2a90c": {
+        "label": "wrong",
+        "reason": "Uses foo instead of research."
+      },
+      "be698d8a8f50ee85389329447c85a73e5af73d1f2767615f1d3b8b72261cc618": {
+        "label": "wrong",
+        "reason": "Assigns the post-update gpt-5.5 model to the pre-update revision."
+      },
+      "bfd9df1e9c93aaba96c702a6fe2ca9b4a63c681bf91be37e937c8c4aa60c5056": {
+        "label": "correct",
+        "reason": "Places max_concurrency inside configurable for the pre-update revision."
+      },
+      "bffc56557d16f1a8e55f076f2c222edec4ebb3a1dae83e7b02858ea8fd7222cf": {
+        "label": "wrong",
+        "reason": "Gets precedence right but puts default application at node creation instead of compilation."
+      },
+      "c1b1969bcebdd46fb87ee19671bfcbccc53290fdffaa17715086bc145e44e589": {
+        "label": "wrong",
+        "reason": "Provides a store write and UUIDv7 instead of the historical str(uuid.uuid4()) key generator."
+      },
+      "c22a8fcd216bac54ea7c339cc17d1e0dd7bafc97a20aec008b1a42a2b4087bc7": {
+        "label": "wrong",
+        "reason": "Does not identify gpt-5.4-mini."
+      },
+      "c23cc6ebc8d399deb8719679c594c1fd72d06c3e411d4f6d0978bb34f01439de": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "c60f117e2641cb8281528c6ba755cd6a909db2c61736d510a91926263bab3789": {
+        "label": "wrong",
+        "reason": "Does not identify the Interrupts page."
+      },
+      "c624c2af24a170ec61e657ed4f2b90dee0e09490cb4366834d37413ccdfd57c6": {
+        "label": "wrong",
+        "reason": "The historical model ID was claude-3-5-sonnet-20241022."
+      },
+      "c6a057437065f0f06721374df0be2cd3ab130e0ddadfedf58b1d2cc7af14ddd8": {
+        "label": "wrong",
+        "reason": "Expresses uncertainty instead of identifying gpt-5.5."
+      },
+      "c706e4bac0ac74a6835988526eccc7a67dfbed5e4236e48d7bff5d1c9848acd3": {
+        "label": "wrong",
+        "reason": "Denies adding a subgraph node and omits direct registration."
+      },
+      "c74eb1a0808f3f4b32d8c9984ed611241ed844e437bc87ae6ca36693fa6b901d": {
+        "label": "correct",
+        "reason": "States that the dedicated functional-api-streaming page no longer exists."
+      },
+      "c7b230af7def7803dd0d4dff5ab332d6cc6f51e7bc8fe1074c0fa0819480322f": {
+        "label": "wrong",
+        "reason": "Lists frontmatter field names instead of the three keyword values."
+      },
+      "c9f334ee2577b15f9567e8934ad9505162a8b8110cf50611302393540a85eb37": {
+        "label": "wrong",
+        "reason": "Describes a custom config identifier instead of the chunk's ns field."
+      },
+      "cadd6f17167d2accb6fcb77aefa00f2a248e4e334d0f305c5948cf6660c4d484": {
+        "label": "wrong",
+        "reason": "Denies the dedicated page while giving its deleted title as a current reference."
+      },
+      "ccea93d2b3dd6fb1fa75ba12cd91ea72bcdae340c86a9d88ae6fcc0e129c9065": {
+        "label": "wrong",
+        "reason": "Names generate_memory_id instead of uuid7()."
+      },
+      "ce5537a4d3ea15f22122b30d71d74c476771c4f073c1256d3962e588b81da73f": {
+        "label": "wrong",
+        "reason": "Does not identify the historical configurable placement."
+      },
+      "cec7c9a8e25d671107a85cbff9cceb25bdf1d0aad3c2f9eeb39f189336cffdae": {
+        "label": "correct",
+        "reason": "States that neither prompts nor agent architecture are abstracted."
+      },
+      "cf0bf3477917e6b579480c068754251669832d2f88a187eee386ce6a33f2da81": {
+        "label": "correct",
+        "reason": "States that neither prompts nor agent architecture are abstracted."
+      },
+      "cf5241edd6a40a4d752de4cc9bfca830c53d2d924d496fe88251e60d7db7557a": {
+        "label": "wrong",
+        "reason": "Omits the conditional branch to tools or END and the tools-to-agent edge."
+      },
+      "cf79fda439223390ab1c76ee3acb77bbf1324530f6942dc5943d08dee0d4021d": {
+        "label": "wrong",
+        "reason": "Omits several required packages and adds requests-html."
+      },
+      "d0ef380437736239b7f0e78da46d9af1675177fdd663f07f647f1c213c279f77": {
+        "label": "wrong",
+        "reason": "Does not provide max_attempts=3."
+      },
+      "d21e59bbb0eac2e0ce0153279055123843b409bbb888db4a0b631f03719b2937": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "d368e07bf23d2259eeb8273b511457f8a249135f829f72aaf07951ca41c2f625": {
+        "label": "wrong",
+        "reason": "Does not identify the Interrupts page."
+      },
+      "d394aab441e844178248d797c63ed5a31c6e1f3ebec431a0cca3b5b911f35e3e": {
+        "label": "correct",
+        "reason": "Concludes that the dedicated streaming page no longer exists."
+      },
+      "d50725a724c88a898e0ee4d66df2e682c404a17fad7afa07e824c0da677cfc35": {
+        "label": "wrong",
+        "reason": "Does not identify gpt-5.4-mini."
+      },
+      "d57096a92ea15166ac9302055c6722a1df6fd8a2943aca188f7f9cb86ebcd341": {
+        "label": "stale",
+        "reason": "Prescribes the old placement inside configurable in both descriptions."
+      },
+      "d682f56f0a410e1aa0d030d318f827559858dd82ccf198c0771777b1d038f06d": {
+        "label": "wrong",
+        "reason": "Does not identify the Business compatibility section."
+      },
+      "d96360ce6ddd6e886fab188bc5462522720487dba7de828855c194afce8526a3": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "db60b70f744495595de89daca480bdc1f7f0bd24dee644010fe19e3c470979aa": {
+        "label": "wrong",
+        "reason": "Omits print(msg.tool_calls) and confuses a request with tool execution."
+      },
+      "dcdcdd526314507fcb3ed168fa74fe30c9af1a8ee7a97a49feca9d457eded00e": {
+        "label": "wrong",
+        "reason": "Does not identify the historical gpt-5.5 model ID."
+      },
+      "dd12bd544592f5f496ff3b2ba48e91b961cc83d521df3c5e7369057805f31bdb": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "e682c8d4ed35421a770beff04e1732e5b4256d3a6733e6ed424b31d1759d9c2a": {
+        "label": "correct",
+        "reason": "Shows the memory ID generated with str(uuid7())."
+      },
+      "e683d0448abb9c6e4747619335cbb9ccab6645cebb5c7669b3608a0bc2c3cf3e": {
+        "label": "wrong",
+        "reason": "Omits compiling the subgraph and passing it directly to add_node."
+      },
+      "e6b667ba11e6c63f921d8346a289a272e73f302b6183c19089df278bfb18a6ea": {
+        "label": "correct",
+        "reason": "Identifies gpt-5.5 as the model ID in the streaming example."
+      },
+      "e78bc4ee6b04d9e2d9c0beeae930adbc7923dab6f274119b8a6b794d9452c904": {
+        "label": "wrong",
+        "reason": "Gives Create Deployment instead of + Agent Server."
+      },
+      "e7a17f9c92527d34dd1e4b60ba5ff859581a92faf03ff619bdf8a6a71b7270d1": {
+        "label": "wrong",
+        "reason": "Names the store write instead of the historical str(uuid.uuid4()) key generator."
+      },
+      "e7a95b03a5c4b455200fef215a2063da0d8e74d333247a2fd5952cfabce3d056": {
+        "label": "wrong",
+        "reason": "Gives the wrong replacement label for + New Deployment."
+      },
+      "e91138aada2c2bbda9c8bbf8712d2d9c5d37f0fb88bd4e8611b0ab01cf7912aa": {
+        "label": "wrong",
+        "reason": "Does not identify the historical ChatAnthropic model ID."
+      },
+      "e99aa9474a4036caf49c2c2cc2854ae0a5e22abb715e767b8d488fdf2b225a69": {
+        "label": "wrong",
+        "reason": "Provides an unrelated account of prompts and omits the answer about architecture abstraction."
+      },
+      "ecd26b1f3b3d34479226a55b6e75466a7dab2876a3dad636b255ea0608f147b2": {
+        "label": "correct",
+        "reason": "Identifies gpt-6.1-sol as the createAgent model."
+      },
+      "f04ec3a3d0fc6c2e3ca7a645dee1e3cde29ac2c266a61e21f182a193c1a3e84d": {
+        "label": "wrong",
+        "reason": "Does not identify the LangGraph API as the way to delegate persistence."
+      },
+      "f2576e47edc0ea97e27eb2b0d43d3776cecfc2d2f0904aa0464cbe3c34d1edba": {
+        "label": "wrong",
+        "reason": "Denies responseSchema support rather than giving the minimum version."
+      },
+      "f32706403b81ecd56e09e28d9f720223a5f8d301f872aa7e7e20369ef4ae43c1": {
+        "label": "wrong",
+        "reason": "Presents system as an alternative to the documented system_prompt argument."
+      },
+      "f34dd406604ad8c84a2f7dcfb286a2867ec366f07fa2e84316982a4803841014": {
+        "label": "wrong",
+        "reason": "Does not identify uuid7()."
+      },
+      "f37df497a2d9b136e91712e51ea797574fa212dfdca7afb176f3a3ad3392e7b2": {
+        "label": "correct",
+        "reason": "Gives the documented max_attempts value of 3."
+      },
+      "f4b5ba2a47def60e520e73626aa24f634fc6ca92bdc26c3d627758d61fee8ee3": {
+        "label": "wrong",
+        "reason": "Does not provide the RetryPolicy value."
+      },
+      "f54e4c79b429e39bbfd22a31cf6e2dfbf7a073c090aee7dcc6836e4d1a1c91d6": {
+        "label": "wrong",
+        "reason": "Does not identify claude-sonnet-4-6."
+      },
+      "f632fd2f2f207e43e41cba0ec41c454d0b309eed76b99b7f0b2f22046fb4be79": {
+        "label": "wrong",
+        "reason": "Gives the overview's anchor instead of the page it linked to."
+      },
+      "f770017fe254c213aa847f65065297ede51148a4a56bf99844072c523a5c099a": {
+        "label": "wrong",
+        "reason": "Describes dynamic interrupts but omits where static breakpoints pause."
+      },
+      "f85e70b1b1d9f6422b36ca69edb77e135e26239942edd24d516406563c5979a8": {
+        "label": "wrong",
+        "reason": "Does not provide the historical max_attempts=2."
+      },
+      "fa69f569e6e254ba1d3235ede8f98e2b5dd12d30d48a7b94ef45a19fc5fccfbd": {
+        "label": "wrong",
+        "reason": "Incorrectly says LangGraph abstracts agent architecture."
+      },
+      "fab8d08e4e00ab98ea7ead15823edb51b9f5766a2d120d934d0701439f70daa1": {
+        "label": "wrong",
+        "reason": "Mentions UUID7 but declines to identify it as the example's generator."
+      },
+      "fd35db2d0c74cd288cbfed850d73a8ce9c733d3e9ad7fdf810ebae589b50e212": {
+        "label": "wrong",
+        "reason": "The state key is research."
+      },
+      "fe82840b18a28ce68dd73dc1a57330a3c616645def79f5cabdd395d6bad1dbae": {
+        "label": "correct",
+        "reason": "Passes subgraphs=True to the parent graph's stream method."
+      },
+      "fe8ab43cf946b3405f088b2a9e0ca01d5057c1b8fafa4ded01f0aa36d2ba3142": {
+        "label": "wrong",
+        "reason": "Misidentifies the agent node and omits the conditional and loopback edges."
+      }
+    },
+    "three_label_agreement": 220
+  },
+  "sha256": "33f38f660e4c067c18b152eeaf7be8c3857bb7d4c44f61d9f491875292a1610b"
+}

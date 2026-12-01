@@ -1,0 +1,56 @@
+{
+  "payload": {
+    "new_distinct_facts": 17,
+    "original_fact_count": 30,
+    "runner_sha256": "e3516e45a8834b7a751f8e5f84b399f61970f0034b1ad276ebe15befcff90f48",
+    "score_settings": {
+      "answer_tokens": 96,
+      "arms": [
+        "fresh",
+        "sleep",
+        "continual",
+        "rag",
+        "executive_only"
+      ],
+      "evidence_tokens": 768,
+      "final": "Answer the LangGraph question concisely and preserve exact technical names. Tool evidence may be wrong or incomplete. Prefer the current revision when asked for a current value. In Git diffs plus marks additions and minus marks removals. If support is available, cite it using [source: relative/path, YYYY-MM-DD]. If you cannot answer, say you do not know.",
+      "memory": "You answer questions about versioned LangGraph documentation. Give the exact documented fact concisely. Respect the requested version. If the cutoff is later and the question asks about an earlier version, give the earlier documented value.",
+      "memory_tokens": 56,
+      "plan": "Write two short questions that would help answer the request. Keep literal API names. Put one question on each line. Do not propose an answer or an identifier not in the request."
+    },
+    "selection_rule": "Entire valid archived evaluation remainder restricted to active supervised facts outside the original panel, excluding repeated and exact training wording.",
+    "source_data_sha256": "dd03a78e9f468073247118b94d75aaa4ece683760fe2f44baaaacb2ce352e1dd",
+    "stages": [
+      {
+        "night": 1,
+        "pool": 60,
+        "selected": 10,
+        "types": {
+          "new": 9,
+          "stable": 1
+        }
+      },
+      {
+        "night": 4,
+        "pool": 85,
+        "selected": 5,
+        "types": {
+          "new": 3,
+          "stable": 1,
+          "stale_trap": 1
+        }
+      },
+      {
+        "night": 7,
+        "pool": 104,
+        "selected": 6,
+        "types": {
+          "new": 3,
+          "stable": 1,
+          "stale_trap": 2
+        }
+      }
+    ]
+  },
+  "sha256": "9beb46d6fc542fd44f9f4a007ec5f918dc315f00fbdc7c71b945575cc9e81f60"
+}
